@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Salary distribution lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6fb;color:#172848;font:16px/1.5 system-ui}
+main{max-width:720px;margin:auto;padding:6vh 5%}
+h1{font-size:clamp(2rem,6vw,3rem);margin:.3em 0;line-height:1.1}
+small{color:#4349ad;font-weight:bold;letter-spacing:.1em}
+textarea,button{display:block;font:inherit;border-radius:10px;padding:12px;margin:10px 0}
+textarea{width:100%;border:1px solid #9aacc4}button{background:#334797;color:white;border:0;cursor:pointer}
+section{padding:20px;background:white;border-radius:14px}
+dl{display:grid;grid-template-columns:1fr 1fr}dd{margin:0;text-align:right;font-weight:bold}
+.row{display:grid;grid-template-columns:5em 1fr 2em;align-items:center;gap:10px}
+meter{width:100%}#error{color:#9e2137}
+</style></head>
+<body><main><small>LOCAL DATA LAB</small><h1>Salary distribution</h1>
+<p>Explore fictional monthly amounts in INR. Use sample values only. Entries stay in this tab.</p>
+<form><label for="values">Enter up to 500 amounts separated by spaces or commas. Omit thousands separators.</label>
+<textarea id="values" rows="3" maxlength="10000">25000 30000 40000 55000 60000 70000 95000</textarea>
+<button>Calculate distribution</button></form>
+<p id="error" role="alert"></p><section aria-live="polite" id="output"></section>
+</main><script src="stats.js"></script></body></html>

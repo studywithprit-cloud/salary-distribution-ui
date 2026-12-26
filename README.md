@@ -1,25 +1,7 @@
-# Salary Distribution UI
+# Salary distribution lab
 
-A partial application layout for exploring a salary distribution interface.
+Open index.html in a browser. Enter fictional monthly INR amounts and calculate the mean, median and counts in four bands. Each boundary belongs to the higher band. A value of 25000 belongs in the second band.
 
-**C# · XAML**
+Use plain numbers without thousands separators. Inputs stay in memory. No storage or network is required. Run node --test stats.test.js for the arithmetic and input checks.
 
-## How it works
-
-The directory contains application and main-page files, plus a second page layout under `Views/`. The XAML documents are placeholders.
-
-## Inspect the project
-
-Review the supplied source inventory from PowerShell before restoring a project scaffold.
-
-```powershell
-Get-ChildItem -Recurse -File -Include *.xaml,*.cs,*.csproj
-```
-
-## What to check
-
-Identify which main-page implementation should be retained and restore the corresponding project file and XAML root elements before trying to compile.
-
-## Scope and limitations
-
-There is no runnable project definition in this snapshot. Keep real payroll and employee information out of development fixtures.
+The browser version works independently. The original XAML files are placeholders without a .NET project and are retained for reference.
